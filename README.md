@@ -57,18 +57,22 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 0 | 1 | 0 | 6 | 21 |
-| last60d | 2026-09-29 | 4 | 0 | 1 | 1 | 10 | 67 |
-| 90d | 2026-08-30 | 4 | 0 | 6 | 4 | 16 | 81 |
-| last180d | 2026-06-01 | 6 | 0 | 13 | 8 | 29 | 146 |
-| 360d | 2025-12-03 | 8 | 0 | 15 | 34 | 56 | 269 |
-| last720d | 2024-12-08 | 16 | 0 | 27 | 90 | 111 | 507 |
+| 30d | 2026-10-30 | 3 | 0 | 1 | 0 | 5 | 21 |
+| last60d | 2026-09-30 | 4 | 0 | 1 | 1 | 10 | 67 |
+| 90d | 2026-08-31 | 4 | 0 | 6 | 3 | 14 | 81 |
+| last180d | 2026-06-02 | 6 | 0 | 13 | 8 | 29 | 146 |
+| 360d | 2025-12-04 | 8 | 0 | 15 | 34 | 56 | 269 |
+| last720d | 2024-12-09 | 16 | 0 | 27 | 90 | 111 | 507 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [trident-installer-26.10.2.tar.gz](https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz) | 110.3 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/trident). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -79,4 +83,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T06:54:09Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T06:17:28Z._
