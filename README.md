@@ -14,11 +14,11 @@ x install trident
 
 ## Code insight
 
-Total: **3,287,655** lines of code across **6209** files in the top 5 languages.
+Total: **3,330,590** lines of code across **6228** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,150,537 | 560,147 | 589,886 | 6095 |
+| Go | 2,193,472 | 563,267 | 593,513 | 6114 |
 | Yaml | 962,567 | 128 | 424 | 78 |
 | Json | 172,630 | 0 | 18 | 29 |
 | Python | 699 | 188 | 188 | 6 |
@@ -42,37 +42,33 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v26.10.2` (2026-11-25)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 886 · **Forks**: 284 · **Open issues**: 1,047 · **Contributors**: 98
+- **Stars**: 886 · **Forks**: 285 · **Open issues**: 1,047 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 48 · **Closed issues**: 813 · **Open issues**: 234 · **Commits**: 1968
+- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 48 · **Closed issues**: 813 · **Open issues**: 234 · **Commits**: 1972
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 0 | 1 | 1 | 5 | 20 |
-| last60d | 2026-10-03 | 4 | 0 | 1 | 2 | 10 | 62 |
-| 90d | 2026-09-03 | 4 | 0 | 6 | 3 | 14 | 86 |
-| last180d | 2026-06-05 | 6 | 0 | 13 | 9 | 29 | 151 |
-| 360d | 2025-12-07 | 8 | 0 | 15 | 35 | 56 | 274 |
-| last720d | 2024-12-12 | 16 | 0 | 27 | 91 | 111 | 515 |
+| 30d | 2026-11-04 | 1 | 0 | 1 | 0 | 5 | 24 |
+| last60d | 2026-10-05 | 4 | 0 | 1 | 2 | 10 | 66 |
+| 90d | 2026-09-05 | 4 | 0 | 3 | 3 | 13 | 90 |
+| last180d | 2026-06-07 | 6 | 0 | 13 | 9 | 29 | 155 |
+| 360d | 2025-12-09 | 8 | 0 | 15 | 35 | 56 | 278 |
+| last720d | 2024-12-14 | 16 | 0 | 27 | 91 | 111 | 519 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [trident-installer-26.10.2.tar.gz](https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz) | 110.3 MiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/trident). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -83,4 +79,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:42:16Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:17:52Z._
