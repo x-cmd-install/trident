@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 886 · **Forks**: 285 · **Open issues**: 1,047 · **Contributors**: 99
+- **Stars**: 886 · **Forks**: 286 · **Open issues**: 1,047 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -57,18 +57,22 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 0 | 1 | 0 | 5 | 22 |
-| last60d | 2026-10-08 | 4 | 0 | 1 | 2 | 9 | 54 |
-| 90d | 2026-09-08 | 4 | 0 | 3 | 3 | 12 | 88 |
-| last180d | 2026-06-10 | 6 | 0 | 13 | 9 | 28 | 144 |
-| 360d | 2025-12-12 | 8 | 0 | 15 | 33 | 55 | 274 |
-| last720d | 2024-12-17 | 16 | 0 | 27 | 89 | 111 | 518 |
+| 30d | 2026-11-08 | 1 | 0 | 1 | 0 | 5 | 22 |
+| last60d | 2026-10-09 | 3 | 0 | 1 | 1 | 8 | 54 |
+| 90d | 2026-09-09 | 4 | 0 | 3 | 3 | 12 | 88 |
+| last180d | 2026-06-11 | 6 | 0 | 13 | 9 | 27 | 144 |
+| 360d | 2025-12-13 | 8 | 0 | 15 | 33 | 55 | 274 |
+| last720d | 2024-12-18 | 16 | 0 | 27 | 89 | 111 | 517 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [trident-installer-26.10.2.tar.gz](https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz) | 110.3 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/trident). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -79,4 +83,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:57:50Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:16:48Z._
