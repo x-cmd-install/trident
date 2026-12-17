@@ -57,18 +57,22 @@ x install trident
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 0 | 1 | 0 | 10 | 21 |
-| last60d | 2026-10-17 | 3 | 0 | 2 | 1 | 15 | 51 |
-| 90d | 2026-09-17 | 4 | 0 | 2 | 2 | 18 | 93 |
-| last180d | 2026-06-19 | 6 | 0 | 14 | 9 | 34 | 145 |
-| 360d | 2025-12-21 | 8 | 0 | 16 | 31 | 60 | 278 |
-| last720d | 2024-12-26 | 16 | 0 | 28 | 89 | 117 | 523 |
+| 30d | 2026-11-17 | 1 | 0 | 1 | 0 | 10 | 21 |
+| last60d | 2026-10-18 | 3 | 0 | 2 | 1 | 15 | 51 |
+| 90d | 2026-09-18 | 4 | 0 | 2 | 2 | 17 | 93 |
+| last180d | 2026-06-20 | 6 | 0 | 14 | 9 | 34 | 145 |
+| 360d | 2025-12-22 | 8 | 0 | 16 | 31 | 60 | 278 |
+| last720d | 2024-12-27 | 16 | 0 | 28 | 89 | 117 | 523 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [trident-installer-26.10.2.tar.gz](https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz) | 110.3 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/trident) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
 
 ## 改进这些数据
 
@@ -79,4 +83,4 @@ trident 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T11:28:57Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T05:03:49Z._
