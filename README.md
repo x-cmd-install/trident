@@ -14,11 +14,11 @@ x install trident
 
 ## Code insight
 
-Total: **3,336,120** lines of code across **6235** files in the top 5 languages.
+Total: **3,339,507** lines of code across **6236** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,199,002 | 562,616 | 594,347 | 6121 |
+| Go | 2,202,389 | 562,760 | 594,656 | 6122 |
 | Yaml | 962,567 | 128 | 424 | 78 |
 | Json | 172,630 | 0 | 18 | 29 |
 | Python | 699 | 188 | 188 | 6 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v26.10.2` (2026-11-25)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 889 · **Forks**: 285 · **Open issues**: 1,054 · **Contributors**: 99
+- **Stars**: 889 · **Forks**: 285 · **Open issues**: 1,056 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 816 · **Open issues**: 238 · **Commits**: 1981
+- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 816 · **Open issues**: 240 · **Commits**: 1984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 0 | 1 | 0 | 10 | 21 |
-| last60d | 2026-10-18 | 3 | 0 | 2 | 1 | 15 | 51 |
-| 90d | 2026-09-18 | 4 | 0 | 2 | 2 | 17 | 93 |
-| last180d | 2026-06-20 | 6 | 0 | 14 | 9 | 34 | 145 |
-| 360d | 2025-12-22 | 8 | 0 | 16 | 31 | 60 | 278 |
-| last720d | 2024-12-27 | 16 | 0 | 28 | 89 | 117 | 523 |
+| 30d | 2026-11-18 | 1 | 0 | 1 | 0 | 12 | 24 |
+| last60d | 2026-10-19 | 3 | 0 | 2 | 1 | 17 | 54 |
+| 90d | 2026-09-19 | 4 | 0 | 2 | 2 | 19 | 96 |
+| last180d | 2026-06-21 | 6 | 0 | 14 | 9 | 36 | 148 |
+| 360d | 2025-12-23 | 8 | 0 | 16 | 31 | 62 | 281 |
+| last720d | 2024-12-28 | 16 | 0 | 28 | 89 | 119 | 526 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:03:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:30:21Z._
