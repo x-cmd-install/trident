@@ -47,32 +47,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 889 · **Forks**: 285 · **Open issues**: 1,056 · **Contributors**: 99
+- **Stars**: 889 · **Forks**: 285 · **Open issues**: 1,057 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 816 · **Open issues**: 240 · **Commits**: 1984
+- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 817 · **Open issues**: 240 · **Commits**: 1984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 1 | 0 | 12 | 24 |
-| last60d | 2026-10-19 | 3 | 0 | 2 | 1 | 17 | 54 |
-| 90d | 2026-09-19 | 4 | 0 | 2 | 2 | 19 | 96 |
-| last180d | 2026-06-21 | 6 | 0 | 14 | 9 | 36 | 148 |
-| 360d | 2025-12-23 | 8 | 0 | 16 | 31 | 62 | 281 |
-| last720d | 2024-12-28 | 16 | 0 | 28 | 89 | 119 | 526 |
+| 30d | 2026-11-19 | 1 | 0 | 1 | 1 | 12 | 24 |
+| last60d | 2026-10-20 | 3 | 0 | 2 | 2 | 17 | 54 |
+| 90d | 2026-09-20 | 4 | 0 | 2 | 3 | 19 | 96 |
+| last180d | 2026-06-22 | 6 | 0 | 12 | 10 | 35 | 148 |
+| 360d | 2025-12-24 | 8 | 0 | 16 | 32 | 62 | 281 |
+| last720d | 2024-12-29 | 16 | 0 | 28 | 90 | 119 | 526 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [trident-installer-26.10.2.tar.gz](https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz) | 110.3 MiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/trident). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -83,4 +79,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:30:21Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:24:57Z._
