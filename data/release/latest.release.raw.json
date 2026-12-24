@@ -33,7 +33,7 @@
   "immutable": false,
   "prerelease": false,
   "created_at": "2026-11-24T22:02:00Z",
-  "updated_at": "2026-11-25T20:02:06Z",
+  "updated_at": "2026-12-23T14:39:35Z",
   "published_at": "2026-11-25T20:02:06Z",
   "assets": [
     {
@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 115699076,
       "digest": "sha256:185aa28ad3bb84947ce08e190dc2149870a9fe61ca81a358ca15281aebbd5966",
-      "download_count": 2361,
+      "download_count": 2461,
       "created_at": "2026-11-25T19:31:36Z",
       "updated_at": "2026-11-25T19:31:40Z",
       "browser_download_url": "https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz"
@@ -75,5 +75,5 @@
   ],
   "tarball_url": "https://api.github.com/repos/NetApp/trident/tarball/v26.10.2",
   "zipball_url": "https://api.github.com/repos/NetApp/trident/zipball/v26.10.2",
-  "body": "## Changes since v26.10.1\r\n\r\n### Trident\r\n\r\n**Fixes:**\r\n\r\n- **Kubernetes:** Fixed crash caused by concurrent NodePublish calls.\r\n- **Kubernetes:** Fixed issue where a subset of possible SVM data LIFs were discovered during backend initialize and subsequent iSCSI volume attachments.\r\n- **Kubernetes:** Fixed volume clone metadata so the TridentVolume records the requested StorageClass and AccessMode when cloning across StorageClasses on the same backend, including when concurrency is enabled (Issue [#1162](https://github.com/NetApp/trident/issues/1162))."
+  "body": "## Changes since v26.10.1\r\n\r\n### Trident\r\n\r\n**Fixes:**\r\n\r\n- **Kubernetes:** Fixed crash caused by concurrent NodePublish calls.\r\n- **Kubernetes:** Fixed issue where a subset of possible SVM data LIFs were discovered during backend initialize and subsequent iSCSI volume attachments.\r\n- **Kubernetes:** Fixed volume clone metadata so the TridentVolume records the requested StorageClass and AccessMode when cloning across StorageClasses on the same backend, including when concurrency is enabled (Issue [#1162](https://github.com/NetApp/trident/issues/1162)).\r\n\r\nIf you are using iSCSI/FC and have dataLIF which are configured on SVM but not reachable to the Kubernetes cluster, Do not upgrade to 26.10.0 / 26.10.1 /26.10.2"
 }
