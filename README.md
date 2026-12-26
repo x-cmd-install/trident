@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 890 · **Forks**: 285 · **Open issues**: 1,063 · **Contributors**: 99
+- **Stars**: 890 · **Forks**: 285 · **Open issues**: 1,064 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 817 · **Open issues**: 246 · **Commits**: 1989
+- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 49 · **Closed issues**: 817 · **Open issues**: 247 · **Commits**: 1989
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 1 | 1 | 18 | 27 |
-| last60d | 2026-10-26 | 3 | 0 | 2 | 2 | 22 | 50 |
-| 90d | 2026-09-26 | 4 | 0 | 2 | 3 | 25 | 98 |
-| last180d | 2026-06-28 | 6 | 0 | 10 | 10 | 41 | 147 |
-| 360d | 2025-12-30 | 8 | 0 | 16 | 32 | 68 | 286 |
-| last720d | 2025-01-04 | 16 | 0 | 28 | 90 | 125 | 530 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 1 | 17 | 27 |
+| last60d | 2026-10-27 | 3 | 0 | 2 | 2 | 23 | 50 |
+| 90d | 2026-09-27 | 4 | 0 | 2 | 3 | 26 | 98 |
+| last180d | 2026-06-29 | 6 | 0 | 10 | 10 | 41 | 147 |
+| 360d | 2025-12-31 | 8 | 0 | 16 | 32 | 69 | 286 |
+| last720d | 2025-01-05 | 16 | 0 | 28 | 90 | 126 | 530 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:04:03Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:02:17Z._
