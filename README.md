@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 51 · **Closed issues**: 817 · **Open issues**: 250 · **Commits**: 1989
+- **Releases**: 79 · **Merged PRs**: 4 · **Open PRs**: 53 · **Closed issues**: 817 · **Open issues**: 250 · **Commits**: 1989
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 3 | 1 | 20 | 16 |
-| last60d | 2026-10-31 | 2 | 0 | 4 | 2 | 24 | 46 |
-| 90d | 2026-10-01 | 4 | 0 | 4 | 3 | 29 | 92 |
-| last180d | 2026-07-03 | 5 | 0 | 12 | 10 | 44 | 143 |
-| 360d | 2026-01-04 | 8 | 0 | 18 | 32 | 72 | 283 |
-| last720d | 2025-01-09 | 16 | 0 | 30 | 90 | 128 | 527 |
+| 30d | 2026-12-01 | 0 | 0 | 5 | 1 | 20 | 16 |
+| last60d | 2026-11-01 | 2 | 0 | 6 | 2 | 24 | 46 |
+| 90d | 2026-10-02 | 4 | 0 | 6 | 3 | 29 | 92 |
+| last180d | 2026-07-04 | 5 | 0 | 14 | 10 | 44 | 143 |
+| 360d | 2026-01-05 | 8 | 0 | 20 | 32 | 72 | 283 |
+| last720d | 2025-01-10 | 16 | 0 | 32 | 89 | 128 | 527 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for trident lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:29:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:31:20Z._
